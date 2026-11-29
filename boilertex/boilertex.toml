@@ -32,3 +32,26 @@ packages = [
     "doi=false"
   ] }
 ]
+
+[templates.paper]
+bib_file = "bibliography.bib"
+documentclass = { class = "article", class_opts = ["draft"] }
+packages = [
+  { pkg_name = "polyglossia", setup = [
+    "\\setdefaultlanguage{english}",
+    "\\setotherlanguage[numerals=arabic]{hebrew}",
+    "\\newfontfamily\\hebrewfont[Script=Hebrew]{Frank Ruehl CLM}"
+  ] },
+  { pkg_name = "CrimsonPro" },
+  { pkg_name = "fontenc", pkg_opts = ["T1"] },
+  { pkg_name = "inputenc", pkg_opts = ["utf8x"] },
+  { pkg_name = "hyperref", pkg_opts = ["hidelinks", "hypertexnames=false"] },
+  { pkg_name = "nowidow", pkg_opts = ["defaultlines=2", "all"] },
+  { pkg_name = "csquotes", pkg_opts = ["autostyle", "italian=guillemets"] },
+  { pkg_name = "biblatex-chicago", pkg_opts = [
+    "notes",
+    "backend=biber",
+    "isbn=false",
+    "doi=false"
+  ] }
+]

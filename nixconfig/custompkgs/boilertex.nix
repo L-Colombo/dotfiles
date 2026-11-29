@@ -8,14 +8,14 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "boilertex";
-  version = "0.1.0";
+  version = "0.1.1";
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "L-Colombo";
     repo = "boilertex";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-NcOla1r7tY4sw3CtZfzUumLU18NQbRbA0soiYkl6OoA=";
+    hash = "sha256-ZFHnaErY/jguF6ZUvI71l6RY6m+3fJH+yxGwjVOHGMQ=";
   };
 
   nativeBuildInputs = [ installShellFiles ];
@@ -29,7 +29,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     installShellCompletion etc/shell_comp/{_boilertex,boilertex.bash}
   '';
 
-  cargoHash = "sha256-sgMT73gbG+G5yklrjUopmpZTJNXboXi241Z3p73wQnk=";
+  cargoHash = "sha256-AVhxlyhnECAQ7J6Q2de8pdoWfwcjFvJvP/+ZMfOuHNQ=";
 
   passthru.updateScript = nix-update-script { };
 
