@@ -138,6 +138,10 @@
       unstable = import <nixos-unstable> {
         config = {
           allowUnfree = true;
+          # FIX: remove when Zotero is updated to version 11
+          permittedInsecurePackages = [
+            "firefox-esr-140-bin-unwrapped-140.17.0esr"
+          ];
         };
       };
 
@@ -274,12 +278,12 @@
       yazi
       zathura
       zip
-      zotero
       zoxide
       zsh
 
       # Unstable packages
       unstable.zoom-us
+      unstable.zotero
 
       # Custom packages
       boilertex
