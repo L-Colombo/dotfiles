@@ -16,8 +16,8 @@
     }
   },
   "cursor_shape": "block",
-  "ui_font_family": "CaskaydiaCove Nerd Font Propo",
-  "buffer_font_family": "CaskaydiaCove Nerd Font Propo",
+  "ui_font_family": "UbuntuMono Nerd Font Propo",
+  "buffer_font_family": "UbuntuMono Nerd Font Propo",
   "auto_update": false,
   "restore_on_startup": "last_workspace",
   "disable_ai": true,

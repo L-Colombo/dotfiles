@@ -460,5 +460,5 @@
 
 (load (expand-file-name custom-file))
 (load "~/.emacs.d/custom-functions.el")
-(set-frame-font "CaskaydiaCove Nerd Font Propo 18" nil t)
+(set-frame-font "UbuntuMono Nerd Font Propo 18" nil t)
 (load-theme  'modus-vivendi-tritanopia t)
