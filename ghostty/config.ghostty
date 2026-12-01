@@ -8,10 +8,10 @@ cursor-style-blink         = true
 
 
 font-size                  = 16
-font-family                = "UbuntuMono Nerd Font Propo"
-font-family-bold           = "UbuntuMono Nerd Font Propo"
-font-family-italic         = "UbuntuMono Nerd Font Propo"
-font-family-bold-italic    = "UbuntuMono Nerd Font Propo"
+font-family                = "CaskaydiaCove Nerd Font Propo"
+font-family-bold           = "CaskaydiaCove Nerd Font Propo"
+font-family-italic         = "CaskaydiaCove Nerd Font Propo"
+font-family-bold-italic    = "CaskaydiaCove Nerd Font Propo"
 
 
 background-opacity         = 0.90
