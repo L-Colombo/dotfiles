@@ -181,6 +181,7 @@
       cargo-nextest
       clippy
       rustfmt
+      evcxr # rust repl
 
       # LSPs
       bash-language-server
