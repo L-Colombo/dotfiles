@@ -40,7 +40,9 @@ packages = [
   { pkg_name = "polyglossia", setup = [
     "\\setdefaultlanguage{english}",
     "\\setotherlanguage[numerals=arabic]{hebrew}",
-    "\\newfontfamily\\hebrewfont[Script=Hebrew]{Frank Ruehl CLM}"
+    "\\newfontfamily\\hebrewfont[Script=Hebrew]{Frank Ruehl CLM}",
+    "\\newcommand{\\Hfootnote}[1]{\\textenglish{\\LTRfootnote{#1}}}",
+    "\\newcommand{\\textH}[1]{\\texthebrew{#1}}"
   ] },
   { pkg_name = "CrimsonPro" },
   { pkg_name = "fontenc", pkg_opts = ["T1"] },
