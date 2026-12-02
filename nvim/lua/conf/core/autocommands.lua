@@ -49,6 +49,7 @@ autocmd("Filetype", {
         "python",
         "rust",
         "typescript",
+        "yaml",
     },
     callback = function()
         vim.treesitter.start()
