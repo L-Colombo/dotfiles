@@ -50,6 +50,7 @@
 (global-set-key (kbd "C-c w w") 'whitespace-mode)
 (global-set-key (kbd "C-x C-. C-f") #'find-file-at-point)
 (global-set-key (kbd "M-=") #'count-words)
+(global-set-key (kbd "<f5>") #'revert-buffer)
 
 ;; MacOs SETTINGS
 ;; (setq mac-option-modifier nil
