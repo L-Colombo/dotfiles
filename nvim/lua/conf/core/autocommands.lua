@@ -42,6 +42,7 @@ autocmd("Filetype", {
         "gomod",
         "gosum",
         "javascript",
+        "javascriptreact",
         "haskell",
         "lua",
         "nix",
@@ -49,6 +50,7 @@ autocmd("Filetype", {
         "python",
         "rust",
         "typescript",
+        "typescriptreact",
         "yaml",
     },
     callback = function()
