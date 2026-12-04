@@ -2,13 +2,13 @@ local enable = vim.lsp.enable
 local config = vim.lsp.config
 
 enable({
-    "hls",
-    "rust_analyzer",
     "bashls",
     "clangd",
     "clojure_lsp",
     "cssls",
+    "emmet_language_server",
     "gopls",
+    "hls",
     "jdtls",
     "jsonls",
     "laravel_lsp",
@@ -18,6 +18,7 @@ enable({
     "phpactor",
     "pyright",
     "ruff",
+    "rust_analyzer",
     "texlab",
     "tinymist",
     "tombi",
