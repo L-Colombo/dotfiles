@@ -61,9 +61,7 @@ HISTCONTROL=ignoreboth
 function tsu() {
     CURRENT_SESSION=$(basename "$PWD")
 
-    tmux has-session -t "$CURRENT_SESSION" 2>/dev/null
-
-    if (( $? == 0 )); then
+    if tmux has-session -t "$CURRENT_SESSION" 2>/dev/null; then
         tmux attach-session -t "$CURRENT_SESSION"
     else
         tmux new-session -d -s "$CURRENT_SESSION" nvim;
