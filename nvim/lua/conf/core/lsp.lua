@@ -19,6 +19,7 @@ enable({
     "pyright",
     "ruff",
     "rust_analyzer",
+    "tailwindcss",
     "texlab",
     "tinymist",
     "tombi",
