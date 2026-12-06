@@ -67,6 +67,7 @@
   };
 
   environment.sessionVariables = {
+    NIX_SHELL_PRESERVE_PROMPT = 1;
     MOZ_ENABLE_WAYLAND = "1";
     QT_QPA_PLATFORMTHEME = "kde";
     # for deadkeys to work properly on Ghostty
@@ -297,6 +298,7 @@
     nerd-fonts.caskaydia-cove
     nerd-fonts.iosevka
     nerd-fonts.iosevka-term-slab
+    nerd-fonts.mononoki
     nerd-fonts.ubuntu-mono
     nerd-fonts.terminess-ttf
   ];
