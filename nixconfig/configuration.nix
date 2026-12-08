@@ -279,6 +279,7 @@
       wofi
       yazi
       zathura
+      zellij
       zip
       zoxide
       zsh
