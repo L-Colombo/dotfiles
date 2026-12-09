@@ -14,9 +14,9 @@ font-family-italic         = "Mononoki Nerd Font Propo"
 font-family-bold-italic    = "Mononoki Nerd Font Propo"
 
 
-background-opacity         = 0.90
+background-opacity         = 0.95
 window-theme               = dark
 window-width               = 88
 window-height              = 24
 # window-decoration        = none
-theme                      = Modus Vivendi
+theme                      = Gruber Darker

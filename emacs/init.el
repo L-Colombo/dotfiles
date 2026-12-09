@@ -462,4 +462,4 @@
 (load (expand-file-name custom-file))
 (load "~/.emacs.d/custom-functions.el")
 (set-frame-font "Mononoki Nerd Font Propo 18" nil t)
-(load-theme  'modus-vivendi-tritanopia t)
+(load-theme  'gruber-darker t)
