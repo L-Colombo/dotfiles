@@ -462,4 +462,4 @@
 (load (expand-file-name custom-file))
 (load "~/.emacs.d/custom-functions.el")
 (set-frame-font "IosevkaTermSlab Nerd Font Propo 18" nil t)
-(load-theme  'gruber-darker t)
+(load-theme  'doom-gruvbox t)
