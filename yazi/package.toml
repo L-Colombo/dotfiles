@@ -10,5 +10,5 @@ hash = "fc8fb278e5e1ede76b7a57c76a6db28b"
 
 [[flavor.deps]]
 use = "dangooddd/kanagawa"
-rev = "04985d1"
-hash = "c69a63981e254a3a06a11c2bf0e6af1d"
+rev = "cd5d437"
+hash = "aef55ec001a4bed3321a1d944cc85dcc"
