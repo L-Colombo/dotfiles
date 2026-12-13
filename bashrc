@@ -66,6 +66,7 @@ function tsu() {
     else
         tmux new-session -d -s "$CURRENT_SESSION" nvim;
         tmux new-window -d -n run;
+        tmux send-keys -t run 'source $HOME/.bashrc' Enter C-l;
         tmux new-window -d lazygit;
 
         tmux attach-session -t "$CURRENT_SESSION";

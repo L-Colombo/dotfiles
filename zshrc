@@ -117,6 +117,7 @@ function tsu() {
     else
         tmux new-session -d -s $CURRENT_SESSION nvim;
         tmux new-window -d -n run;
+        tmux send-key -t run 'source $HOME.zshrc' Enter C-l;
         tmux new-window -d lazygit;
 
         tmux attach-session -t $CURRENT_SESSION;
