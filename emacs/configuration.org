@@ -47,7 +47,7 @@
 (add-to-list 'default-frame-alist '(height . 34))
 (add-to-list 'default-frame-alist '(width . 102))
 
-(set-frame-font "Mononoki Nerd Font Propo 15" nil t)
+(set-frame-font "IosevkaTermSlab Nerd Font Propo 15" nil t)
 #+end_src
 
 *** Mark

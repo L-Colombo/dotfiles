@@ -279,7 +279,7 @@
       wofi
       yazi
       zathura
-      zellij
+      # zellij
       zip
       zoxide
       zsh
