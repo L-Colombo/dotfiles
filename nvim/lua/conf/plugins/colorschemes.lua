@@ -3,7 +3,11 @@ return {
         "ellisonleao/gruvbox.nvim",
         config = function()
             require("gruvbox").setup({
-                contrast = "hard"
+                contrast = "hard",
+                overrides = {
+                    ["@tag.builtin.tsx"]   = { fg = "#458588" },
+                    ["@tag.attribute.tsx"] = { fg = "#b16286" },
+                }
             })
         end
     },
