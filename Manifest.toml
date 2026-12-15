@@ -17,5 +17,6 @@ starship = { name = "starship.toml", location = "cfg" }
 bashrc = { name = ".bashrc", location = "home" }
 tmux = { name = ".tmux.conf", location = "home" }
 vimrc = { name = ".vimrc", location = "home" }
+wezterm = { name = "wezterm", location = "cfg" }
 zellij = { name = "zellij", location = "cfg" }
 zshrc = { name = ".zshrc", location = "home" }

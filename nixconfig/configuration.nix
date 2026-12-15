@@ -275,6 +275,7 @@
       unzip
       vlc
       waybar
+      wezterm
       whatsie
       wofi
       yazi

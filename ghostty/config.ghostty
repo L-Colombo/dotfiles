@@ -8,10 +8,10 @@ cursor-style-blink         = true
 
 
 font-size                  = 16
-font-family                = "IosevkaTermSlab Nerd Font Propo"
-font-family-bold           = "IosevkaTermSlab Nerd Font Propo"
-font-family-italic         = "IosevkaTermSlab Nerd Font Propo"
-font-family-bold-italic    = "IosevkaTermSlab Nerd Font Propo"
+font-family                = "CaskaydiaCove Nerd Font Propo"
+font-family-bold           = "CaskaydiaCove Nerd Font Propo"
+font-family-italic         = "CaskaydiaCove Nerd Font Propo"
+font-family-bold-italic    = "CaskaydiaCove Nerd Font Propo"
 
 
 background-opacity         = 0.95
