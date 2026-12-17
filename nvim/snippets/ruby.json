@@ -1,0 +1,10 @@
+{
+  "def": {
+    "body": [
+      "def ${1:name}",
+      "    ${2:code}",
+      "end$0"
+    ],
+    "prefix": "def"
+  }
+}

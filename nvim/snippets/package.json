@@ -60,6 +60,12 @@
           "python"
         ],
         "path": "./python.json"
+      },
+      {
+        "language": [
+          "ruby"
+        ],
+        "path": "./ruby.json"
       }
     ]
   },
