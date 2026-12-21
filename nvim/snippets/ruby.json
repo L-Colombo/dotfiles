@@ -1,4 +1,12 @@
 {
+  "class": {
+    "body": [
+      "class ${1:ClassName}",
+      "    $2",
+      "end$0"
+    ],
+    "prefix": "class"
+  },
   "def": {
     "body": [
       "def ${1:name}",
@@ -6,5 +14,13 @@
       "end$0"
     ],
     "prefix": "def"
+  },
+  "subclass": {
+    "body": [
+      "class ${1:ClassName} < ${2:ParentClass}",
+      "    $3",
+      "end"
+    ],
+    "prefix": "subclass"
   }
 }

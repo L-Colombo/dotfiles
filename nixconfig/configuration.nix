@@ -257,7 +257,6 @@
       pamixer
       papirus-icon-theme
       pavucontrol
-      proton-vpn
       qpdf
       ripgrep
       ripgrep-all
@@ -286,6 +285,7 @@
       zsh
 
       # Unstable packages
+      unstable.proton-vpn
       unstable.zoom-us
       unstable.zotero
 

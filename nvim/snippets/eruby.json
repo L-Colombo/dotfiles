@@ -1,1 +1,42 @@
-{"ltif":{"prefix":"ltif","body":"<%= link_to_if ${1:cond}, \"${2:name}\", ${3:opts} %>"},"bt":{"prefix":"bt","body":"<%= button_to \"${1:name}\", ${2:opts} %>$0"},"ltun":{"prefix":"ltun","body":"<%= link_to_unless ${1:cond}, \"${2:name}\", ${3:opts} %>"},"lt":{"prefix":"lt","body":"<%= link_to \"${1:name}\", ${2:url}, ${3:options} %>$0"}}
+{
+  "%": {
+    "body": "<% $1 %>$0",
+    "prefix": "erb"
+  },
+  "bt": {
+    "body": "<%= button_to \"${1:name}\", ${2:opts} %>$0",
+    "prefix": "bt"
+  },
+  "each": {
+    "body": [
+      "<% @${1:model}.each do |${2:var}| %>",
+      "    $3",
+      "<% end %>"
+    ],
+    "prefix": "each"
+  },
+  "erb#": {
+    "body": "<%# $1 %>$0",
+    "prefix": "erb#"
+  },
+  "erb=": {
+    "body": "<%= $1 %>$0",
+    "prefix": "erb="
+  },
+  "lt": {
+    "body": "<%= link_to \"${1:name}\", ${2:url} %>$0",
+    "prefix": "lt"
+  },
+  "ltif": {
+    "body": "<%= link_to_if ${1:cond}, \"${2:name}\", ${3:opts} %>",
+    "prefix": "ltif"
+  },
+  "lto": {
+    "body": "<%= link_to \"${1:name}\", ${2:url}, ${3:options} %>$0",
+    "prefix": "lto"
+  },
+  "ltun": {
+    "body": "<%= link_to_unless ${1:cond}, \"${2:name}\", ${3:opts} %>",
+    "prefix": "ltun"
+  }
+}
