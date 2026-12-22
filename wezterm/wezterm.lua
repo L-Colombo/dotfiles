@@ -6,7 +6,9 @@ config.font = wezterm.font("CaskaydiaCove Nerd Font Propo")
 config.font_size = 16
 
 -- Colors
-config.color_scheme = "Gruvbox dark, hard (base16)"
+-- config.color_scheme = "Gruvbox dark, hard (base16)"
+-- config.color_scheme = "Kasugano (terminal.sexy)"
+config.color_scheme = "Kanagawa (Gogh)"
 config.colors = {
     cursor_border = "#fc0fc0",
     cursor_bg = "#fc0fc0",

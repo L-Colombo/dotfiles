@@ -79,6 +79,9 @@
 (use-package doom-themes
   :defer t
   :ensure t)
+(use-package kanagawa-themes
+  :defer t
+  :ensure t)
 (use-package gruber-darker-theme
   :defer t
   :ensure t
@@ -462,4 +465,4 @@
 (load (expand-file-name custom-file))
 (load "~/.emacs.d/custom-functions.el")
 (set-frame-font "CaskaydiaCove Nerd Font Propo 18" nil t)
-(load-theme  'doom-gruvbox t)
+(load-theme  'kanagawa-wave t)
