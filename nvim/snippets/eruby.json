@@ -7,6 +7,14 @@
     "body": "<%= button_to \"${1:name}\", ${2:opts} %>$0",
     "prefix": "bt"
   },
+  "do": {
+    "body": [
+      "<% ${1:action} do %>",
+      "    ${2:code}",
+      "<% end %>"
+    ],
+    "prefix": "do"
+  },
   "each": {
     "body": [
       "<% @${1:model}.each do |${2:var}| %>",
